@@ -1,41 +1,39 @@
-#Readme File
+Simple to use and configure UI & Driver for Logitech G13 Gamepad for Ubuntu.
 
-# Notes #
-I've only tried this on Ubuntu 11.04 64 bit version.  No promises that it will work
-on your version even if it's the same.
+User Interface written in Java.  Driver written in C++.
 
-
-# Requirements #
-libusb-1.0
-if you don't have it, you can get it by "sudo apt-get install libusb-1.0"
-
-Java version 1.6 or higher
-
-# Download #
-Download zip file from http://code.google.com/p/linux-g13-driver/downloads/list
-Unzip into your favorite directory
-
-# Build #
-Open a console (command prompt)
-Go to the directory where you unzipped your download
-type "make"
+How to use:
+  1. Download the project zip file.
+  1. Unzip it to what ever directory.
+  1. In console type "make" in the directory you unzipped too.
+  1. Run the UI config tool first (java -jar Linux-G13-GUI.jar)
+  1. Run the Driver (sudo ./Linux-G13-Driver)
+  1. Enjoy
 
 
-# Running Application #
-Run the config tool first!
-> In a command prompt go to the directory where you unzipped your download
-> and type "java -jar Linux-G13-GUI.jar"
-> This will bring up the UI and create the initial files needed for your driver.
-> All config files are saved in $(HOME)/.g13
+---
 
-Run the driver
-> In a command prompt go to the directory where you unzipped your download
-> and type "sudo ./G13-Linux-Driver"
+January 2012
 
-If you are configuring the application while the driver is running, the driver will
-not pick up changes unless you select a different bindings set or you can restart
-the driver.
+Just FYI, I am no longer working on this project, but the driver still works.
 
-The top 4 buttons under the LCD screen select the bindings.
 
-The joystick currently only supports key mappings.
+---
+
+November 2013
+
+Some people have contributed extremely awesome information on the [issues](https://code.google.com/p/linux-g13-driver/issues/list) tab and on message boards.  I **strongly** encourage you to use them as well.
+
+
+---
+
+Author: Jim Gupta
+
+jim.gupta@gmail.com
+
+---
+
+![http://i53.tinypic.com/2na679u.jpg](http://i53.tinypic.com/2na679u.jpg)
+
+
+Driver is written in C++, original driver code borrowed from https://github.com/ecraven/g13.
