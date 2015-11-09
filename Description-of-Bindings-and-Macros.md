@@ -25,7 +25,7 @@ In ~/.g13 you can find your bindings files.  The file names contain the binding 
 ---
 
 ## Default Bindings ##
-![http://i51.tinypic.com/1zgq9tv.jpg](http://i51.tinypic.com/1zgq9tv.jpg)
+![](https://github.com/Tetz95/linux-g13-driver/blob/master/images/macro.jpg)
 
 
 ---
