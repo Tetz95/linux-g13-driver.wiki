@@ -27,7 +27,7 @@ Some people have contributed extremely awesome information on the [issues](https
 
 ---
 
-![](https://github.com/Tetz95/linux-g13-driver/blob/master/images/ConfigTool.jpg)
+![](https://github.com/Tetz95/linux-g13-driver/blob/master/docs/ConfigTool.jpg)
 
 
 Driver is written in C++, original driver code borrowed from https://github.com/ecraven/g13.
