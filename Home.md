@@ -4,11 +4,12 @@ User Interface written in Java.  Driver written in C++.
 
 How to use:
   1. Download the project zip file.
-  1. Unzip it to what ever directory.
-  1. In console type "make" in the directory you unzipped too.
-  1. Run the UI config tool first (java -jar Linux-G13-GUI.jar)
-  1. Run the Driver (sudo ./Linux-G13-Driver)
-  1. Enjoy
+  2. Unzip it to what ever directory.
+  3. In console type "make" in the directory you unzipped too.
+  4. Run the UI config tool first: ``java -jar Linux-G13-GUI.jar``
+  5. Run the Driver: ``sudo ./Linux-G13-Driver``
+  6. There is no six.
+  7. Profit!
 
 
 ---
