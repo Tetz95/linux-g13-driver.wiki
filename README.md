@@ -12,7 +12,7 @@ if you don't have it, you can get it by "sudo apt-get install libusb-1.0"
 Java version 1.6 or higher
 
 # Download #
-Download zip file from http://code.google.com/p/linux-g13-driver/downloads/list
+Download zip file from https://github.com/Tetz95/linux-g13-driver/tree/master/distros
 Unzip into your favorite directory
 
 # Build #
