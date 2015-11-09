@@ -11,13 +11,11 @@ How to use:
   6. There is no six.
   7. Profit!
 
-
 ---
 
 January 2012
 
 Just FYI, I am no longer working on this project, but the driver still works.
-
 
 ---
 
@@ -25,8 +23,8 @@ November 2013
 
 Some people have contributed extremely awesome information on the [issues](https://github.com/Tetz95/linux-g13-driver/issues) tab and on message boards.  I **strongly** encourage you to use them as well.
 
-
 ---
+
 
 ![](https://github.com/Tetz95/linux-g13-driver/blob/master/docs/ConfigTool.jpg)
 
