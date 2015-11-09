@@ -7,7 +7,7 @@ How to use:
  2. Unzip it to what ever directory.
  3. In console type `make` in the directory you unzipped too.
  4. Run the UI config tool first: `java -jar Linux-G13-GUI.jar`
- 5. Run the Driver: `sudo ./Linux-G13-Driver`
+ 5. Run the driver: `sudo ./Linux-G13-Driver`
  6. There is no six.
  7. Profit!
 
