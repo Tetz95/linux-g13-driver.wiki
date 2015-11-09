@@ -8,7 +8,7 @@ A macro is a set of key sequences and delays.  The UI allows the capture of keys
 
 These key bindings (G13 keys to normal keyboard keys or macros) are saved in a configuration file which is called bindings.  There are 4 bindings files.  A bindings file is loaded into the driver by selecting one of the 4 keys right below the LCD screen on the G13 Gamepad.
 
-All bindings and macro definitions are saved under your home directory in `./g13` or `$home/.g13`.  The bindings and macros are created the first time the Java UI is executed.
+All bindings and macro definitions are saved under your home directory in `.g13` or `$home/.g13`.  The bindings and macros are created the first time the Java UI is executed.
 
 In most cases a user will never have to modify a bindings or macro file by hand.  The java user interface should provide the functionality needed.
 
