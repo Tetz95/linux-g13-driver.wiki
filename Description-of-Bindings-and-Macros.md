@@ -19,7 +19,7 @@ If the user's configuration files become corrupt or unusable, the user can delet
 
 ##Bindings Definition
 
-In `~/.g13` you can find your bindings files.  The file names contain the binding mapping to the G13 gamepad key mapping.  The leftmost bindings key on the G13 keyboard loads bindings-0.properties (B0 key on image below).  The second from the left loads bindings-1.properties (B1 key on image below) and so forth.
+In `~/.g13` you can find your bindings files.  The file names contain the binding mapping to the G13 gamepad key mapping.  The leftmost bindings key on the G13 keyboard loads `bindings-0.properties` (B0 key on image below).  The second from the left loads `bindings-1.properties` (B1 key on image below) and so forth.
 
 
 ---
@@ -32,7 +32,7 @@ In `~/.g13` you can find your bindings files.  The file names contain the bindin
 
 ##Binding Files Definition
 
-Binding files (bindings-0.properties, bindings-1.properties, etc) are property files with key/value pairing.  Any line that starts with # is a comment line and is ignored by the driver.
+Binding files (`bindings-0.properties`, `bindings-1.properties`, etc) are property files with key/value pairing.  Any line that starts with # is a comment line and is ignored by the driver.
 
 ###Color
 The color key defines the LCD color.  The value for this is an rgb value separated by commas.
@@ -42,16 +42,16 @@ ie: `color=r,b,g` where r/b/g are a value between 0 and 255
 The Gxx keys define the gamepad key.  Please note that these keys have a numeric value of 1 less than what is on the G13 gamepad (because computers start at 0 and humans start at 1).  The value of these keys is either pass-through or macro.
 
 ###Pass-through
-Pass-through is defined as p followed by the k.linux\_keycode
+Pass-through is defined as p followed by the k.linux_keycode
 
-ie: G0=p,k.3
+ie: `G0=p,k.3`
 
 This line defines the G1 key on the gamepad to be a pass-through with keycode 3 (which is the "1" on the keyboard).  Linux keycodes are defined below.
 
 ###Macro
-Macro is defined by m followed by macro\_id followed by repeat\_flag
+Macro is defined by `m` followed by `macro_id` followed by `repeat_flag`
 
-ie: G1=m,12,1
+ie: `G1=m,12,1`
 
 This line defines the G2 key on the gamepad to be assigned to macro #12 and repeat while the key is pressed (1 for repeat, 0 for one time per key down).
 
@@ -60,32 +60,32 @@ This line defines the G2 key on the gamepad to be assigned to macro #12 and repe
 
 ##Macro Files Definition
 
-Macro files (macro-id.properties) are property files with key/value pairing.  Any line that starts with # is a comment line and is ignored by the driver.
+Macro files (`macro-id.properties`) are property files with key/value pairing.  Any line that starts with # is a comment line and is ignored by the driver.
 
 Up to 200 macros (and files) can be defined and used by the driver and UI.
 
 ###Name
 The name key defines the name of the macro shown on the UI.
 
-ie: name=My Macro
+ie: `name=My Macro`
 
 The above line defines the name of the macro.
 
 ###Id
 The id key defines the id of the macro.
 
-ie: id=2
+ie: `id=2`
 
-The above line defines that this macro id is 2.  The file that it's saved in must contain the same id.  If the id is 2, than the file name must be macro-2.properties
+The above line defines that this macro id is 2.  The file that it's saved in must contain the same id.  If the id is 2, than the file name must be `macro-2.properties`.
 
 ###Sequence
-The sequence key defines the sequence of events that take place in the macro.  There are 3 types of events: key down (kd), key up (ku) and delay (d).
+The sequence key defines the sequence of events that take place in the macro.  There are 3 types of events: key down (`kd`), key up (`ku`) and delay (`d`).
 
-Each of the events are followed by a period (.) and then the corresponding value of the event.  In the case of key down and key up events, an event code occurs.  In the case of delay events a time in milliseconds occurs.
+Each of the events are followed by a period (`.`) and then the corresponding value of the event.  In the case of key down and key up events, an event code occurs.  In the case of delay events a time in milliseconds occurs.
 
-ie: sequence=kd.29,d.395,kd.12,d.82,ku.12,d.365,ku.29
+ie: `sequence=kd.29,d.395,kd.12,d.82,ku.12,d.365,ku.29`
 
-The above line defines a sequence of: L\_CTRL Key Down, delay of 395 ms (0.395 seconds), MINUS Key down, delay of 82 ms, MINUS key up, delay of 365 ms, L\_CTRL Key Up.
+The above line defines a sequence of: L_CTRL Key Down, delay of 395 ms (0.395 seconds), MINUS Key down, delay of 82 ms, MINUS key up, delay of 365 ms, L_CTRL Key Up.
 
 
 ---
